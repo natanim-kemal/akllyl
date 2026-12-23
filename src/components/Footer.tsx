@@ -3,7 +3,7 @@ export default function Footer() {
     const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="py-20 md:py-32 bg-brand-bg dark:bg-black border-t border-black/5 dark:border-white/5 transition-colors duration-500 text-white">
+        <footer className="py-20 md:py-32 bg-brand-bg dark:bg-black border-t border-black/5 dark:border-white/5 transition-colors duration-500">
             <div className="container mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-start gap-16">
                 <div className="max-w-md">
                     <div className="text-4xl font-bold tracking-[0.2em] uppercase mb-6 flex flex-row"><Image
@@ -48,7 +48,7 @@ export default function Footer() {
                     href="https://maps.app.goo.gl/7h9w8SW4NRmbJqvc9"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center md:justify-start gap-2 text-white hover:opacity-70 transition-opacity w-full md:w-auto"
+                    className="inline-flex items-center justify-center md:justify-start gap-2 hover:opacity-70 transition-opacity w-full md:w-auto"
                     aria-label="View on Google Maps"
                 >
                     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
