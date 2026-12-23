@@ -88,16 +88,16 @@ export default function Appointments() {
                         {/* Floating hand pointer */}
                     </div>
 
-                    <div className="text-white dark:bg-zinc-900 p-10 md:p-12 shadow-2xl rounded-2xl border  border-zinc-50 dark:border-zinc-800 animate-slide-in-right">
-                        <div className="flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] mb-10 opacity-70 border-b border-zinc-500 dark:border-zinc-300 pb-4">
+                    <div className="bg-white text-zinc-900 dark:bg-zinc-900 dark:text-white p-10 md:p-12 shadow-2xl rounded-2xl border border-zinc-200 dark:border-zinc-800 animate-slide-in-right">
+                        <div className="flex items-center gap-3 text-[10px] uppercase tracking-[0.4em] mb-10 opacity-70 border-b border-zinc-200 dark:border-zinc-300 pb-4">
                             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>
                             Select Appointment
                         </div>
-                        <div className="space-y-8 text-white">
+                        <div className="space-y-8">
                             {options.map((item, idx) => (
-                                <div key={idx} className="flex justify-between items-center group cursor-pointer border-b border-zinc-50 dark:border-zinc-300 pb-6 last:border-0">
+                                <div key={idx} className="flex justify-between items-center group cursor-pointer border-b border-zinc-200 dark:border-zinc-300 pb-6 last:border-0">
                                     <div className="transition-transform group-hover:translate-x-2">
                                         <div className="text-sm md:text-base font-medium">{item.name}</div>
                                         <div className="text-[10px] opacity-70 font-sans mt-1 uppercase tracking-widest">{item.time} @ {item.price}</div>
